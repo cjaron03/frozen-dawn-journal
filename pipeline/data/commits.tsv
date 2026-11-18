@@ -1526,3 +1526,14 @@
 2026-11-14	0	0	Merge pull request #182 from cjaron03/docs/kevins-blanket-plan
 2026-11-14	2	2	docs: mark the kevins blanket plan approved
 2026-11-14	94	1	docs: plan the kevins blanket branch
+2026-11-14	99	0	feat: prepare the Kevin's Blanket Check playtest world
+2026-11-14	186	0	feat: add Kevin's thermal blanket to the creative tab
+2026-11-17	0	0	Merge pull request #183 from cjaron03/feat/kevins-blanket
+2026-11-17	5	2	docs: record the kevins blanket build
+2026-11-17	6	0	feat: give the thermal blanket its approved texture
+2026-11-17	41	11	fix: keep the first-join grant spent after a death
+2026-11-17	44	13	feat: put the evacuation notice under ORSA's order
+2026-11-17	84	7	feat: hand new players Kevin's notice and blanket on first join
+2026-11-17	130	0	docs: draw the kevins blanket texture mockup
+2026-11-17	264	0	docs: draw the evacuation notice mockup
+2026-11-17	497	74	feat: print the evacuation notice as an ORSA sheet
