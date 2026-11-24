@@ -1537,3 +1537,16 @@
 2026-11-17	130	0	docs: draw the kevins blanket texture mockup
 2026-11-17	264	0	docs: draw the evacuation notice mockup
 2026-11-17	497	74	feat: print the evacuation notice as an ORSA sheet
+2026-11-23	0	0	Merge pull request #184 from cjaron03/docs/the-descent-plan
+2026-11-23	0	0	Merge pull request #185 from cjaron03/feat/the-descent
+2026-11-23	0	0	Merge pull request #186 from cjaron03/docs/the-descent-chambers-plan
+2026-11-23	2	2	docs: mark the descent chambers plan approved
+2026-11-23	2	2	docs: mark the descent plan approved
+2026-11-23	37	0	fix: keep a replaced descent instrument silent until the first clip ends
+2026-11-23	43	2	docs: record the descent slice 1 build
+2026-11-23	150	0	feat: prepare the Descent Pieces Check playtest world
+2026-11-23	197	2	docs: plan the descent, slice 1
+2026-11-23	197	2	feat: add the descent motifs as creative paintings
+2026-11-23	275	2	docs: plan the descent chambers, slice 2
+2026-11-23	411	3	feat: add the descent era sounds
+2026-11-23	2901	1	feat: add the descent instruments and marks to the creative tab
