@@ -1550,3 +1550,23 @@
 2026-11-23	275	2	docs: plan the descent chambers, slice 2
 2026-11-23	411	3	feat: add the descent era sounds
 2026-11-23	2901	1	feat: add the descent instruments and marks to the creative tab
+2026-11-25	2	0	fix: stand the glacial maximum wall's tenth figure upright
+2026-11-25	39	9	test: fire the payoff for real and pin the slot's resync
+2026-11-25	72	2	fix: let descent instruments rotate and recover
+2026-11-25	76	10	fix: keep the house paintings hung and seal the crawl's last step
+2026-11-25	95	6	feat: prepare the Descent Chambers Check save
+2026-11-25	298	2	feat: place the descent with a dev command
+2026-11-25	451	0	feat: let chamber zero drip and remember who reached it
+2026-11-25	849	0	feat: add the descent chamber templates
+2026-11-25	2075	3	feat: add the seated figure and the 2077 slot
+2026-11-27	6	2	fix: show the Chambers check buttons on every launch
+2026-11-27	13	13	fix: point the descent buttons at /fd descent, since /fd is already debug
+2026-12-11	5	1	docs: record the chambers' final gates
+2026-12-11	9	7	feat: play chamber zero's drip at full volume
+2026-12-11	43	2	fix: let pickaxes dig the crawl floor as they dig stone
+2026-12-11	46	3	docs: record the chambers' visual pass and the belly crawl
+2026-12-11	119	7	feat: make the last passage to chamber zero a belly crawl
+2026-12-12	0	0	Merge pull request #187 from cjaron03/feat/the-descent-chambers
+2026-12-12	0	0	Merge pull request #188 from cjaron03/docs/the-descent-worldgen-plan
+2026-12-12	2	2	docs: mark the descent world generation plan approved
+2026-12-12	227	0	docs: plan the descent world generation, slice 3
