@@ -1568,5 +1568,21 @@
 2026-12-11	119	7	feat: make the last passage to chamber zero a belly crawl
 2026-12-12	0	0	Merge pull request #187 from cjaron03/feat/the-descent-chambers
 2026-12-12	0	0	Merge pull request #188 from cjaron03/docs/the-descent-worldgen-plan
+2026-12-12	0	0	Merge pull request #189 from cjaron03/feat/the-descent-worldgen
+2026-12-12	1	1	fix: let the descent's go button land beside water
 2026-12-12	2	2	docs: mark the descent world generation plan approved
+2026-12-12	2	2	docs: mark the founder echo plan approved
+2026-12-12	3	2	test: expect the descent's where and here commands
+2026-12-12	6	4	test: wait for the descent's entities before the spawn egg check
+2026-12-12	39	1	docs: record the descent's world generation slice
+2026-12-12	85	9	feat: prepare the descent worldgen check
+2026-12-12	85	13	feat: age the descent's hatch collar and site room
+2026-12-12	120	4	fix: keep lived-in ground, Resonants, the vacuum and worldgen threads out of the descent
+2026-12-12	136	0	docs: plan the descent's founder echo, slice 4
+2026-12-12	180	0	feat: plan one descent per world on fresh ground
 2026-12-12	227	0	docs: plan the descent world generation, slice 3
+2026-12-12	296	2	feat: give the descent a hatch and shaft to the surface
+2026-12-12	320	5	feat: keep the room system, spawns and the cold out of the descent
+2026-12-12	590	5	feat: build the world's descent on fresh ground
+2026-12-13	0	0	Merge pull request #190 from cjaron03/docs/the-descent-echo-plan
+2026-12-13	35	5	docs: add the helion hall fix to the founder echo plan
