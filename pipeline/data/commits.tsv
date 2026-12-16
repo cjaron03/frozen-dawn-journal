@@ -1581,8 +1581,24 @@
 2026-12-12	136	0	docs: plan the descent's founder echo, slice 4
 2026-12-12	180	0	feat: plan one descent per world on fresh ground
 2026-12-12	227	0	docs: plan the descent world generation, slice 3
+2026-12-12	235	0	docs: plan the proximity tracker and floodlight
 2026-12-12	296	2	feat: give the descent a hatch and shaft to the surface
 2026-12-12	320	5	feat: keep the room system, spawns and the cold out of the descent
 2026-12-12	590	5	feat: build the world's descent on fresh ground
 2026-12-13	0	0	Merge pull request #190 from cjaron03/docs/the-descent-echo-plan
 2026-12-13	35	5	docs: add the helion hall fix to the founder echo plan
+2026-12-15	0	0	Merge pull request #191 from cjaron03/feat/the-descent-echo
+2026-12-15	0	0	Merge pull request #192 from cjaron03/docs/proximity-tracker-plan
+2026-12-15	1	1	docs: note the descent's slice 4 pr
+2026-12-15	1	1	docs: recheck the proximity tracker plan against the director
+2026-12-15	2	2	docs: mark the proximity tracker plan approved
+2026-12-15	7	0	fix: drop the founder's outline from a figure that is no echo
+2026-12-15	7	5	test: play the founder echo save in creative
+2026-12-15	10	4	test: take back the uplink promise the clearance test makes
+2026-12-15	11	5	docs: record the founder echo mockup rulings
+2026-12-15	27	23	docs: record slice 4's gates and mark the plan built
+2026-12-15	30	2	docs: record the descent's slice 4 in its checkpoint and the roadmap
+2026-12-15	114	7	test: add the founder echo playtest save
+2026-12-15	125	4	feat: choose the founder's echo at the last node
+2026-12-15	132	6	feat: draw the founder's echo
+2026-12-15	202	7	fix: keep helion halls and the terminus vault clear of the descent
