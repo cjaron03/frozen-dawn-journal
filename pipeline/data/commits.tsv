@@ -1617,4 +1617,16 @@
 2026-12-17	0	0	Merge pull request #193 from cjaron03/feat/proximity-tracker
 2026-12-17	0	0	Merge pull request #194 from cjaron03/docs/arc-fence-plan
 2026-12-17	2	2	docs: mark the arc fence plan approved
+2026-12-17	7	66	fix: drop the arc fence's random crackle, keep the hum
+2026-12-17	49	7	fix: spare peaceful architects and load no chunks from fence scans
+2026-12-17	53	8	fix: arc the fence to architects within a block
+2026-12-17	118	26	docs: hand back the arc fence
+2026-12-17	156	0	feat: add the arc fence's spans
 2026-12-17	206	5	docs: plan the arc fence
+2026-12-17	227	0	feat: prepare the arc fence playtest save
+2026-12-17	290	7	feat: ice the arc fence in snowfall
+2026-12-17	405	3	feat: draw the arc fence zap as a bolt
+2026-12-17	589	9	feat: shock what touches the arc fence and stun architects
+2026-12-17	621	4	docs: approve the arc fence mockups and sounds
+2026-12-17	3349	3	feat: add the arc fence's posts and wire
+2026-12-19	0	0	Merge pull request #195 from cjaron03/feat/arc-fence
