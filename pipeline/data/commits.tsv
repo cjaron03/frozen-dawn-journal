@@ -1630,3 +1630,40 @@
 2026-12-17	621	4	docs: approve the arc fence mockups and sounds
 2026-12-17	3349	3	feat: add the arc fence's posts and wire
 2026-12-19	0	0	Merge pull request #195 from cjaron03/feat/arc-fence
+2026-12-21	257	2	docs: plan the sweep turret
+2026-12-22	0	0	Merge pull request #196 from cjaron03/docs/sweep-turret-plan
+2026-12-22	0	0	Merge pull request #197 from cjaron03/feat/defense-touches
+2026-12-22	0	0	Merge remote-tracking branch 'origin/feat/maeve-director' into docs/sweep-turret-mockups
+2026-12-22	1	0	docs: record the fault light ruling
+2026-12-22	1	1	docs: mark the base defense plan approved
+2026-12-22	3	2	docs: record the golem and third-person looks
+2026-12-22	7	5	docs: match the sweep turret's burn to the lash
+2026-12-22	8	7	docs: make the sweep turret's boot read as civilian control
+2026-12-22	9	8	docs: plain boot for the sweep turret, holdovers on its firing screen
+2026-12-22	25	29	docs: show bolts on the sweep turret's dial and tidy after review
+2026-12-22	26	10	fix: slow the tracker's slide so it can be seen
+2026-12-22	33	10	feat: add an antimatter reactor to the defense touches base
+2026-12-22	36	5	fix: give a fenced architect time between stuns
+2026-12-22	41	12	docs: record the owner's sweep turret rulings
+2026-12-22	55	2	docs: record the defense touches build, visual pass and review
+2026-12-22	56	6	fix: show a strolling golem on the tracker
+2026-12-22	57	29	feat: power the defense touches base with a reactor
+2026-12-22	62	17	docs: animate the sweep turret's modules
+2026-12-22	104	4	docs: draw the sweep turret in a base corner at dusk
+2026-12-22	132	10	docs: draw the sweep turret's modules and damage
+2026-12-22	148	9	feat: arc to hostile mobs and rest between arcs at an Architect
+2026-12-22	180	69	feat: build the sweep turret's mechanical sounds on recordings
+2026-12-22	186	121	docs: fire the sweep turret in blaster bolts, with shots to match
+2026-12-22	222	0	feat: prepare the defense touches playtest save
+2026-12-22	252	0	feat: synthesize the sweep turret's sounds
+2026-12-22	285	6	docs: draw the sweep turret's laser, beam and range arc
+2026-12-22	309	3	docs: draw the tracker mode, gate and fault light mockups
+2026-12-22	337	2	docs: draw the sweep turret's screen and its military boot
+2026-12-22	347	25	feat: mark friends and carry the base's tracker feed
+2026-12-22	411	90	feat: add trails, sizes and a focus mode to the tracker
+2026-12-22	463	34	feat: add fault lights and an alarm to the arc fence
+2026-12-22	520	258	docs: plan the base defense upgrades, turret and modules
+2026-12-22	571	0	docs: draw the sweep turret's bodies
+2026-12-22	942	17	feat: add the arc fence gate
+2026-12-22	2289	929	feat: slide the tracker open in the holder's own hand
+2026-12-22	9874	378	feat: draw the tracker and fence upgrades
