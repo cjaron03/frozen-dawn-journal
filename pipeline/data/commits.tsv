@@ -1667,3 +1667,16 @@
 2026-12-22	942	17	feat: add the arc fence gate
 2026-12-22	2289	929	feat: slide the tracker open in the holder's own hand
 2026-12-22	9874	378	feat: draw the tracker and fence upgrades
+2026-12-23	0	0	Merge pull request #198 from cjaron03/docs/sweep-turret-mockups
+2026-12-23	0	0	Merge pull request #199 from cjaron03/feat/sweep-turret
+2026-12-23	30	5	fix: name the sweep turret's stunned button and clear its header
+2026-12-23	53	1	docs: add the sweep turret checkpoint
+2026-12-23	87	14	fix: settle the sweep turret review's three findings
+2026-12-23	134	98	docs: settle the sweep turret's open rules and rewrite its tasks
+2026-12-23	248	0	feat: prepare the sweep turret's playtest world
+2026-12-23	342	0	feat: add the sweep turret's aim, targeting, heat and wear
+2026-12-23	366	18	feat: let the turret melt ice and take coolant
+2026-12-23	819	8	feat: fire the sweep turret's bolts
+2026-12-23	1074	3	feat: add the sweep turret block and its power
+2026-12-23	1076	10	feat: add the sweep turret's screen
+2026-12-23	2480	13	feat: draw and sound the sweep turret
