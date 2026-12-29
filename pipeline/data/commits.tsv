@@ -1715,12 +1715,20 @@
 2026-12-27	204	1	docs: plan the soul turret
 2026-12-27	339	3	docs: record the soul turret
 2026-12-27	357	14	feat: let a soul turret's gun leave its box
+2026-12-28	0	0	Merge pull request #206 from cjaron03/perf/single-gate-run
+2026-12-28	0	0	Merge pull request #207 from cjaron03/chore/test-purge
+2026-12-28	0	0	Merge pull request #208 from cjaron03/perf/lab-snapshot
+2026-12-28	0	0	Merge pull request #209 from cjaron03/fix/gate-stall-timeout
 2026-12-28	0	0	chore: merge feat/maeve-director into chore/test-purge
+2026-12-28	0	0	chore: merge feat/maeve-director into chore/test-purge
+2026-12-28	0	0	chore: merge feat/maeve-director into perf/lab-snapshot
 2026-12-28	1	1	docs: drop a removed test from the descent checkpoint
 2026-12-28	4	3	perf: sum a level's stored heat once per snapshot, not once per room
 2026-12-28	7	155	test: remove tests that cannot fail or repeat others
+2026-12-28	9	5	fix: never let a stalled gate server count as a pass
 2026-12-28	11	4	fix: skip power links a block change cannot affect
 2026-12-28	16	0	docs: record the test purge and gate times
 2026-12-28	26	23	test: scale the free chunk wait to each test's own limit
+2026-12-28	37	3	feat: stop a gate server that makes no progress for ten minutes
 2026-12-28	41	17	fix: never load chunks from a temperature read
 2026-12-28	63	11	test: make the flaky game tests wait for what they need
